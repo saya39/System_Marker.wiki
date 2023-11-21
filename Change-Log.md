@@ -1,2 +1,2 @@
 2023/11/21 0.1.7-RC2
-published on Fractal
+* published on Fractal
