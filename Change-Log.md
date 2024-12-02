@@ -9,6 +9,7 @@
 * Fixed [Displaying Time of Ammo Remaining Marker] option didn't works
 * Fixed [Torpedo Marker missile within angle] option didn't works well
 * Fixed several options didn't works well until restart the whole game
+* Fixed several color options were invisible
 * Minor string fix
 
 ### 2024/02/03 0.1.8
