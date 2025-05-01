@@ -1,3 +1,9 @@
+### 2025/04/27 0.1.9
+* update to 0.98a
+* Global - removed [Sync Color With Flux Reticle] option
+* Torpedo Alarm - added an option to change the alarm's sound effect
+* [Experimental] Distance Marker - a new marker that shows distance from cursor to ship or spicifical weapon (not the final performance)
+
 ### 2024/12/02 0.1.8-RC1
 * Shield Marker - add several options to change the colors of Shield Marker separately
 * Special System Marker - add several options to change the colors when special system is Phase Cloak
